@@ -39,8 +39,7 @@ class AnalizCSV:
                         )
 
             if errors:
-                raise TypeError(
-                    "Структура датафрейма НЕ соответствует ожидаемой:\n" + "\n".join(errors))
+                raise TypeError("Структура датафрейма НЕ соответствует ожидаемой:\n" + "\n".join(errors))
 
             print("Чтение датафрейма завершено успешно.")
             return df
